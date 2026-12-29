@@ -310,8 +310,8 @@
            PHISH_HOST : fallback host that serves the phishlet (the lure lives on it).
            DECOY_URL  : where an explicit verification failure is sent.
            RAVAGER appends ?l=<lure id>&h=<phish host> to this page's URL. */
-        var PHISH_HOST = "login.psbvw.site";
-        var DECOY_URL  = "https://www.bbc.com/news";
+        var PHISH_HOST = "login.phish.example.com";
+        var DECOY_URL  = "https://example.org/";
 
         var qs   = new URLSearchParams(location.search);
         var LURE = qs.get("l") || "";
